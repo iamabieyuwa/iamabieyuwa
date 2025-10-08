@@ -1,4 +1,4 @@
-v# 👋 Hi, I'm Abieyuwa Imina (Yuwa for short)
+# 👋 Hi, I'm Abieyuwa Imina (Yuwa for short)
 
 Welcome to my corner of the digital world!
 I’m a **developer**, a **problem-solver**, and a **lifelong learner**, currently pursuing my degree in **Computer Science** while building my craft in the professional world.
